@@ -1,0 +1,2133 @@
+{
+ "summary": {
+  "date": "2026-12-25",
+  "requested": 500,
+  "collected": 361,
+  "skipped": [
+   "KSF",
+   "NVB",
+   "THD",
+   "KSV",
+   "SSH",
+   "PVS",
+   "IDP",
+   "PVI",
+   "MBS",
+   "IDC",
+   "LGC",
+   "HUT",
+   "BAB",
+   "VCR",
+   "SHS",
+   "NTP",
+   "RGG",
+   "SJG",
+   "SNZ",
+   "DTK",
+   "CEO",
+   "BHN",
+   "SCG",
+   "VIF",
+   "VCS",
+   "DHT",
+   "PGS",
+   "VNR",
+   "VC3",
+   "AST",
+   "PRE",
+   "TET",
+   "TBD",
+   "IPA",
+   "AVC",
+   "DNP",
+   "CDN",
+   "BMS",
+   "VUA",
+   "DTP",
+   "TNG",
+   "OCH",
+   "PGI",
+   "PHS",
+   "PTI",
+   "TTD",
+   "BCG",
+   "PGD",
+   "ITA",
+   "HLB",
+   "VIT",
+   "BVS",
+   "SZG",
+   "TSJ",
+   "HPW",
+   "PLC",
+   "CMM",
+   "TLP",
+   "IFS",
+   "ND2",
+   "VTZ",
+   "VAV",
+   "DSP",
+   "VFS",
+   "BCF",
+   "LDW",
+   "SLS",
+   "HGM",
+   "SBM",
+   "LHC",
+   "BHA",
+   "DNA",
+   "TMG",
+   "BSA",
+   "SZB",
+   "DP3",
+   "LAS",
+   "NET",
+   "DHD",
+   "SEB",
+   "HHC",
+   "TIX",
+   "MVB",
+   "HPI",
+   "QNP",
+   "DRG",
+   "VSN",
+   "SID",
+   "PMC",
+   "GMA",
+   "PSD",
+   "SLD",
+   "C69",
+   "BVL",
+   "MST",
+   "TIG",
+   "DSD",
+   "VGS",
+   "SHN",
+   "VEC",
+   "IDV",
+   "VDP",
+   "CVT",
+   "INN",
+   "TTE",
+   "PVC",
+   "ISH",
+   "KHW",
+   "PEG",
+   "VES",
+   "DXP",
+   "EVS",
+   "PCT",
+   "GVT",
+   "FDC",
+   "WCS",
+   "NFC",
+   "VE4",
+   "MIE",
+   "SII",
+   "VAF",
+   "BSQ",
+   "SGC",
+   "DTD",
+   "SJ1",
+   "S99",
+   "WSB",
+   "AIC",
+   "VNC",
+   "PVM",
+   "CLM",
+   "BCC",
+   "NVT",
+   "DL1",
+   "UPS",
+   "L18",
+   "HNI",
+   "DTL",
+   "SAF"
+  ],
+  "fetch_errors": [],
+  "issues": 283
+ },
+ "issues": [
+  {
+   "symbol": "AAA",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 9,300 cp (1.61%) ở 3 chỗ; lũy kế 578,800 vs cộng lệnh 569,500"
+  },
+  {
+   "symbol": "AAN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 3,500 cp (3.90%) ở 3 chỗ; lũy kế 89,700 vs cộng lệnh 86,200"
+  },
+  {
+   "symbol": "AAS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 24,100 cp (1.31%) ở 6 chỗ; lũy kế 1,842,000 vs cộng lệnh 1,817,900"
+  },
+  {
+   "symbol": "ABB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 240,600 cp (1.66%) ở 11 chỗ; lũy kế 14,503,500 vs cộng lệnh 14,262,900"
+  },
+  {
+   "symbol": "ABT",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:49:22 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "ABW",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 4,900 cp (3.41%) ở 3 chỗ; lũy kế 143,600 vs cộng lệnh 138,700"
+  },
+  {
+   "symbol": "ACB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 171,500 cp (3.03%) ở 7 chỗ; lũy kế 5,661,200 vs cộng lệnh 5,489,700"
+  },
+  {
+   "symbol": "ACG",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:28:55 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "ACV",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 17,700 cp (1.90%) ở 9 chỗ; lũy kế 934,000 vs cộng lệnh 916,300"
+  },
+  {
+   "symbol": "AGG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 127,200 cp (5.57%) ở 10 chỗ; lũy kế 2,284,000 vs cộng lệnh 2,156,800"
+  },
+  {
+   "symbol": "AGP",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:24:21 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "AGR",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 19,600 cp (10.79%) ở 6 chỗ; lũy kế 181,700 vs cộng lệnh 162,100"
+  },
+  {
+   "symbol": "AGX",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:38:11 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "AIG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 100 cp (1.69%) ở 0 chỗ; lũy kế 5,900 vs cộng lệnh 5,800"
+  },
+  {
+   "symbol": "ANV",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 17,600 cp (1.11%) ở 5 chỗ; lũy kế 1,584,900 vs cộng lệnh 1,567,300"
+  },
+  {
+   "symbol": "APF",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 200 cp (6.67%) ở 1 chỗ; lũy kế 3,000 vs cộng lệnh 2,800"
+  },
+  {
+   "symbol": "APH",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:12:30 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "ASM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 8,900 cp (2.23%) ở 3 chỗ; lũy kế 398,300 vs cộng lệnh 389,400"
+  },
+  {
+   "symbol": "BAF",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 141,400 cp (18.70%) ở 4 chỗ; lũy kế 756,300 vs cộng lệnh 614,900"
+  },
+  {
+   "symbol": "BCA",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,200 cp (2.48%) ở 1 chỗ; lũy kế 48,300 vs cộng lệnh 47,100"
+  },
+  {
+   "symbol": "BCM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 9,400 cp (1.42%) ở 5 chỗ; lũy kế 663,900 vs cộng lệnh 654,500"
+  },
+  {
+   "symbol": "BGE",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 100 cp (0.03%) ở 1 chỗ; lũy kế 333,600 vs cộng lệnh 333,500"
+  },
+  {
+   "symbol": "BID",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 68,400 cp (1.83%) ở 13 chỗ; lũy kế 3,736,800 vs cộng lệnh 3,668,400"
+  },
+  {
+   "symbol": "BMI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 100 cp (0.15%) ở 1 chỗ; lũy kế 65,100 vs cộng lệnh 65,000"
+  },
+  {
+   "symbol": "BMI",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:29:19 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "BMJ",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:29:58 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "BRR",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:18:40 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "BSI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 30,600 cp (3.26%) ở 4 chỗ; lũy kế 940,000 vs cộng lệnh 909,400"
+  },
+  {
+   "symbol": "BSR",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 106,600 cp (1.41%) ở 18 chỗ; lũy kế 7,584,200 vs cộng lệnh 7,477,600"
+  },
+  {
+   "symbol": "BVB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 25,700 cp (1.89%) ở 3 chỗ; lũy kế 1,358,800 vs cộng lệnh 1,333,100"
+  },
+  {
+   "symbol": "BVH",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 22,500 cp (4.58%) ở 3 chỗ; lũy kế 490,800 vs cộng lệnh 468,300"
+  },
+  {
+   "symbol": "BWS",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:35:35 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "C4G",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 200 cp (0.10%) ở 1 chỗ; lũy kế 207,500 vs cộng lệnh 207,300"
+  },
+  {
+   "symbol": "CC1",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:57:03 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "CDC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 6,400 cp (3.17%) ở 4 chỗ; lũy kế 201,700 vs cộng lệnh 195,300"
+  },
+  {
+   "symbol": "CII",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 223,600 cp (2.60%) ở 18 chỗ; lũy kế 8,598,800 vs cộng lệnh 8,375,200"
+  },
+  {
+   "symbol": "CKG",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:57:05 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "CLC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:17:39 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "CLI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,800 cp (1.99%) ở 1 chỗ; lũy kế 90,400 vs cộng lệnh 88,600"
+  },
+  {
+   "symbol": "CLX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 3,400 cp (8.54%) ở 1 chỗ; lũy kế 39,800 vs cộng lệnh 36,400"
+  },
+  {
+   "symbol": "CMF",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:19:10 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "CMG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 59,400 cp (3.50%) ở 12 chỗ; lũy kế 1,695,500 vs cộng lệnh 1,636,100"
+  },
+  {
+   "symbol": "CNG",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:11:31 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "CQN",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:04:11 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "CRE",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 12,700 cp (13.64%) ở 1 chỗ; lũy kế 93,100 vs cộng lệnh 80,400"
+  },
+  {
+   "symbol": "CRV",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 09:29:27 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "CSM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 9,000 cp (5.93%) ở 2 chỗ; lũy kế 151,700 vs cộng lệnh 142,700"
+  },
+  {
+   "symbol": "CSV",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 3,100 cp (0.33%) ở 3 chỗ; lũy kế 928,900 vs cộng lệnh 925,800"
+  },
+  {
+   "symbol": "CTD",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 17,500 cp (3.98%) ở 6 chỗ; lũy kế 440,200 vs cộng lệnh 422,700"
+  },
+  {
+   "symbol": "CTG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,019,700 cp (12.83%) ở 48 chỗ; lũy kế 7,948,400 vs cộng lệnh 6,928,700"
+  },
+  {
+   "symbol": "CTI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 11,100 cp (1.72%) ở 2 chỗ; lũy kế 644,600 vs cộng lệnh 633,500"
+  },
+  {
+   "symbol": "CTR",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 26,900 cp (9.06%) ở 8 chỗ; lũy kế 296,800 vs cộng lệnh 269,900"
+  },
+  {
+   "symbol": "CTS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 20,100 cp (1.37%) ở 8 chỗ; lũy kế 1,470,200 vs cộng lệnh 1,450,100"
+  },
+  {
+   "symbol": "DBC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,700 cp (0.08%) ở 2 chỗ; lũy kế 2,040,300 vs cộng lệnh 2,038,600"
+  },
+  {
+   "symbol": "DC4",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 800 cp (0.50%) ở 2 chỗ; lũy kế 158,500 vs cộng lệnh 157,700"
+  },
+  {
+   "symbol": "DCF",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 11:00:47 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DCL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 100 cp (0.06%) ở 1 chỗ; lũy kế 174,200 vs cộng lệnh 174,100"
+  },
+  {
+   "symbol": "DCL",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:27:16 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DCM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 8,600 cp (0.58%) ở 2 chỗ; lũy kế 1,475,900 vs cộng lệnh 1,467,300"
+  },
+  {
+   "symbol": "DCV",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:45:50 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DDV",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 10,200 cp (2.45%) ở 3 chỗ; lũy kế 417,000 vs cộng lệnh 406,800"
+  },
+  {
+   "symbol": "DGC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 8,400 cp (1.17%) ở 4 chỗ; lũy kế 718,100 vs cộng lệnh 709,700"
+  },
+  {
+   "symbol": "DGW",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 10,200 cp (1.19%) ở 3 chỗ; lũy kế 855,400 vs cộng lệnh 845,200"
+  },
+  {
+   "symbol": "DHB",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:39:32 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DHC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 14,800 cp (2.34%) ở 2 chỗ; lũy kế 632,800 vs cộng lệnh 618,000"
+  },
+  {
+   "symbol": "DIG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 69,000 cp (0.87%) ở 4 chỗ; lũy kế 7,959,500 vs cộng lệnh 7,890,500"
+  },
+  {
+   "symbol": "DNH",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:13:03 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DNN",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:28:49 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DNW",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:16:38 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DPG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,900 cp (0.52%) ở 2 chỗ; lũy kế 364,400 vs cộng lệnh 362,500"
+  },
+  {
+   "symbol": "DPM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,500 cp (0.07%) ở 3 chỗ; lũy kế 2,204,100 vs cộng lệnh 2,202,600"
+  },
+  {
+   "symbol": "DRI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 69,300 cp (27.81%) ở 3 chỗ; lũy kế 249,200 vs cộng lệnh 179,900"
+  },
+  {
+   "symbol": "DSC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,000 cp (0.79%) ở 1 chỗ; lũy kế 126,300 vs cộng lệnh 125,300"
+  },
+  {
+   "symbol": "DVN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 200 cp (3.17%) ở 1 chỗ; lũy kế 6,300 vs cộng lệnh 6,100"
+  },
+  {
+   "symbol": "DVN",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:17:39 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "DXG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 33,300 cp (0.43%) ở 4 chỗ; lũy kế 7,720,800 vs cộng lệnh 7,687,500"
+  },
+  {
+   "symbol": "DXS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 74,100 cp (5.07%) ở 3 chỗ; lũy kế 1,460,700 vs cộng lệnh 1,386,600"
+  },
+  {
+   "symbol": "EIB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 13,000 cp (0.26%) ở 2 chỗ; lũy kế 5,042,100 vs cộng lệnh 5,029,100"
+  },
+  {
+   "symbol": "EIC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 11:28:53 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "ELC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 8,700 cp (0.70%) ở 2 chỗ; lũy kế 1,245,400 vs cộng lệnh 1,236,700"
+  },
+  {
+   "symbol": "EVF",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 25,100 cp (1.37%) ở 2 chỗ; lũy kế 1,830,100 vs cộng lệnh 1,805,000"
+  },
+  {
+   "symbol": "F88",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 6,400 cp (3.19%) ở 4 chỗ; lũy kế 200,500 vs cộng lệnh 194,100"
+  },
+  {
+   "symbol": "FCN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 2,000 cp (0.17%) ở 1 chỗ; lũy kế 1,162,600 vs cộng lệnh 1,160,600"
+  },
+  {
+   "symbol": "FIC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 09:40:05 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "FIT",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 19,700 cp (1.01%) ở 1 chỗ; lũy kế 1,953,300 vs cộng lệnh 1,933,600"
+  },
+  {
+   "symbol": "FMC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,100 cp (1.80%) ở 1 chỗ; lũy kế 61,000 vs cộng lệnh 59,900"
+  },
+  {
+   "symbol": "FOC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:25:35 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "FPT",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 81,100 cp (0.96%) ở 3 chỗ; lũy kế 8,428,300 vs cộng lệnh 8,347,200"
+  },
+  {
+   "symbol": "FRT",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 2,100 cp (1.17%) ở 3 chỗ; lũy kế 179,700 vs cộng lệnh 177,600"
+  },
+  {
+   "symbol": "FTS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 9,500 cp (0.39%) ở 3 chỗ; lũy kế 2,425,500 vs cộng lệnh 2,416,000"
+  },
+  {
+   "symbol": "G36",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,900 cp (1.72%) ở 1 chỗ; lũy kế 110,600 vs cộng lệnh 108,700"
+  },
+  {
+   "symbol": "GAS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 900 cp (0.14%) ở 3 chỗ; lũy kế 630,400 vs cộng lệnh 629,500"
+  },
+  {
+   "symbol": "GDA",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,000 cp (2.53%) ở 1 chỗ; lũy kế 39,500 vs cộng lệnh 38,500"
+  },
+  {
+   "symbol": "GEE",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 2,400 cp (0.25%) ở 2 chỗ; lũy kế 976,800 vs cộng lệnh 974,400"
+  },
+  {
+   "symbol": "GEL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,000 cp (0.16%) ở 1 chỗ; lũy kế 627,300 vs cộng lệnh 626,300"
+  },
+  {
+   "symbol": "GEX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 58,600 cp (0.71%) ở 4 chỗ; lũy kế 8,221,900 vs cộng lệnh 8,163,300"
+  },
+  {
+   "symbol": "GMD",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 11,900 cp (1.04%) ở 3 chỗ; lũy kế 1,148,000 vs cộng lệnh 1,136,100"
+  },
+  {
+   "symbol": "GSM",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:25:55 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "GSP",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:12:27 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "GTD",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:09:44 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "GVR",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 28,200 cp (2.36%) ở 3 chỗ; lũy kế 1,192,900 vs cộng lệnh 1,164,700"
+  },
+  {
+   "symbol": "HAC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:56:53 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "HAG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 700 cp (0.03%) ở 1 chỗ; lũy kế 2,580,300 vs cộng lệnh 2,579,600"
+  },
+  {
+   "symbol": "HAH",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 3,400 cp (1.12%) ở 1 chỗ; lũy kế 302,600 vs cộng lệnh 299,200"
+  },
+  {
+   "symbol": "HAN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 500 cp (3.47%) ở 1 chỗ; lũy kế 14,400 vs cộng lệnh 13,900"
+  },
+  {
+   "symbol": "HAN",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:31:47 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "HAP",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:28:49 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "HAX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 300 cp (0.19%) ở 1 chỗ; lũy kế 155,000 vs cộng lệnh 154,700"
+  },
+  {
+   "symbol": "HBC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 2,600 cp (0.56%) ở 2 chỗ; lũy kế 464,400 vs cộng lệnh 461,800"
+  },
+  {
+   "symbol": "HCM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 3,000 cp (0.16%) ở 1 chỗ; lũy kế 1,879,600 vs cộng lệnh 1,876,600"
+  },
+  {
+   "symbol": "HDB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 5,500 cp (0.04%) ở 3 chỗ; lũy kế 12,701,400 vs cộng lệnh 12,695,900"
+  },
+  {
+   "symbol": "HDC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 10,900 cp (0.69%) ở 3 chỗ; lũy kế 1,574,000 vs cộng lệnh 1,563,100"
+  },
+  {
+   "symbol": "HDG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 16,500 cp (0.71%) ở 2 chỗ; lũy kế 2,330,500 vs cộng lệnh 2,314,000"
+  },
+  {
+   "symbol": "HHP",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 100 cp (0.01%) ở 1 chỗ; lũy kế 1,317,700 vs cộng lệnh 1,317,600"
+  },
+  {
+   "symbol": "HHS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 36,100 cp (2.38%) ở 3 chỗ; lũy kế 1,517,400 vs cộng lệnh 1,481,300"
+  },
+  {
+   "symbol": "HHV",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 31,700 cp (0.86%) ở 4 chỗ; lũy kế 3,676,400 vs cộng lệnh 3,644,700"
+  },
+  {
+   "symbol": "HNA",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:19:14 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "HND",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 500 cp (2.99%) ở 1 chỗ; lũy kế 16,700 vs cộng lệnh 16,200"
+  },
+  {
+   "symbol": "HNG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 35,500 cp (0.69%) ở 5 chỗ; lũy kế 5,170,400 vs cộng lệnh 5,134,900"
+  },
+  {
+   "symbol": "HPA",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,000 cp (1.81%) ở 1 chỗ; lũy kế 55,100 vs cộng lệnh 54,100"
+  },
+  {
+   "symbol": "HPG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 37,400 cp (0.17%) ở 3 chỗ; lũy kế 21,723,500 vs cộng lệnh 21,686,100"
+  },
+  {
+   "symbol": "HPX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 100 cp (0.03%) ở 1 chỗ; lũy kế 386,500 vs cộng lệnh 386,400"
+  },
+  {
+   "symbol": "HQC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 300 cp (0.02%) ở 3 chỗ; lũy kế 1,223,800 vs cộng lệnh 1,223,500"
+  },
+  {
+   "symbol": "HRC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:10:37 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "HSG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 7,500 cp (0.22%) ở 2 chỗ; lũy kế 3,450,800 vs cộng lệnh 3,443,300"
+  },
+  {
+   "symbol": "HT1",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 300 cp (0.11%) ở 1 chỗ; lũy kế 276,600 vs cộng lệnh 276,300"
+  },
+  {
+   "symbol": "HTM",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:01:17 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "HTN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 6,500 cp (4.27%) ở 2 chỗ; lũy kế 152,300 vs cộng lệnh 145,800"
+  },
+  {
+   "symbol": "HWS",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:38:01 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "IJC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 5,000 cp (0.16%) ở 1 chỗ; lũy kế 3,157,300 vs cộng lệnh 3,152,300"
+  },
+  {
+   "symbol": "ILB",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:07:30 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "ITC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 200 cp (0.37%) ở 1 chỗ; lũy kế 54,200 vs cộng lệnh 54,000"
+  },
+  {
+   "symbol": "KBC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,600 cp (0.14%) ở 3 chỗ; lũy kế 1,133,200 vs cộng lệnh 1,131,600"
+  },
+  {
+   "symbol": "KDH",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 10,900 cp (0.16%) ở 2 chỗ; lũy kế 6,620,500 vs cộng lệnh 6,609,600"
+  },
+  {
+   "symbol": "KLB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 20,700 cp (1.39%) ở 1 chỗ; lũy kế 1,493,300 vs cộng lệnh 1,472,600"
+  },
+  {
+   "symbol": "KOS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 6,100 cp (0.36%) ở 3 chỗ; lũy kế 1,696,800 vs cộng lệnh 1,690,700"
+  },
+  {
+   "symbol": "LCG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,000 cp (0.08%) ở 1 chỗ; lũy kế 1,324,900 vs cộng lệnh 1,323,900"
+  },
+  {
+   "symbol": "LHG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,100 cp (1.15%) ở 1 chỗ; lũy kế 95,300 vs cộng lệnh 94,200"
+  },
+  {
+   "symbol": "LIC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 100 cp (14.29%) ở 1 chỗ; lũy kế 700 vs cộng lệnh 600"
+  },
+  {
+   "symbol": "LIC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:32:31 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "LPB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 16,600 cp (0.78%) ở 4 chỗ; lũy kế 2,120,300 vs cộng lệnh 2,103,700"
+  },
+  {
+   "symbol": "LSS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 4,500 cp (19.23%) ở 1 chỗ; lũy kế 23,400 vs cộng lệnh 18,900"
+  },
+  {
+   "symbol": "MBB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 34,800 cp (0.26%) ở 4 chỗ; lũy kế 13,231,600 vs cộng lệnh 13,196,800"
+  },
+  {
+   "symbol": "MCH",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 700 cp (0.24%) ở 3 chỗ; lũy kế 289,100 vs cộng lệnh 288,400"
+  },
+  {
+   "symbol": "MIG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 500 cp (1.36%) ở 1 chỗ; lũy kế 36,800 vs cộng lệnh 36,300"
+  },
+  {
+   "symbol": "MML",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 200 cp (0.34%) ở 2 chỗ; lũy kế 58,700 vs cộng lệnh 58,500"
+  },
+  {
+   "symbol": "MPC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 700 cp (17.50%) ở 2 chỗ; lũy kế 4,000 vs cộng lệnh 3,300"
+  },
+  {
+   "symbol": "MPC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:29:52 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "MSB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 36,700 cp (0.47%) ở 4 chỗ; lũy kế 7,767,200 vs cộng lệnh 7,730,500"
+  },
+  {
+   "symbol": "MSH",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 800 cp (1.00%) ở 1 chỗ; lũy kế 80,300 vs cộng lệnh 79,500"
+  },
+  {
+   "symbol": "MSN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 30,200 cp (1.02%) ở 3 chỗ; lũy kế 2,953,700 vs cộng lệnh 2,923,500"
+  },
+  {
+   "symbol": "MSR",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 8,000 cp (0.88%) ở 8 chỗ; lũy kế 908,400 vs cộng lệnh 900,400"
+  },
+  {
+   "symbol": "MTA",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:04:15 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "MVC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,600 cp (16.33%) ở 1 chỗ; lũy kế 9,800 vs cộng lệnh 8,200"
+  },
+  {
+   "symbol": "MVN",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:01:51 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "MWG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 15,400 cp (0.46%) ở 3 chỗ; lũy kế 3,315,800 vs cộng lệnh 3,300,400"
+  },
+  {
+   "symbol": "NAB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 6,300 cp (0.48%) ở 3 chỗ; lũy kế 1,299,200 vs cộng lệnh 1,292,900"
+  },
+  {
+   "symbol": "NCG",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:15:33 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "NDC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:23:46 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "NHH",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:09:48 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "NKG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 24,000 cp (0.37%) ở 3 chỗ; lũy kế 6,467,300 vs cộng lệnh 6,443,300"
+  },
+  {
+   "symbol": "NLG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 38,200 cp (2.20%) ở 3 chỗ; lũy kế 1,739,100 vs cộng lệnh 1,700,900"
+  },
+  {
+   "symbol": "NNC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 300 cp (0.53%) ở 2 chỗ; lũy kế 56,400 vs cộng lệnh 56,100"
+  },
+  {
+   "symbol": "NT2",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 2,900 cp (0.26%) ở 3 chỗ; lũy kế 1,106,700 vs cộng lệnh 1,103,800"
+  },
+  {
+   "symbol": "NTC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:28:14 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "NVL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 101,600 cp (0.83%) ở 5 chỗ; lũy kế 12,258,600 vs cộng lệnh 12,157,000"
+  },
+  {
+   "symbol": "OCB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,000 cp (0.07%) ở 1 chỗ; lũy kế 1,346,200 vs cộng lệnh 1,345,200"
+  },
+  {
+   "symbol": "OGC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 2,700 cp (0.77%) ở 3 chỗ; lũy kế 348,400 vs cộng lệnh 345,700"
+  },
+  {
+   "symbol": "OIL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 5,200 cp (0.93%) ở 5 chỗ; lũy kế 557,400 vs cộng lệnh 552,200"
+  },
+  {
+   "symbol": "OPC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 09:31:33 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "ORS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 4,100 cp (0.14%) ở 2 chỗ; lũy kế 2,835,200 vs cộng lệnh 2,831,100"
+  },
+  {
+   "symbol": "PAC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 4,700 cp (2.64%) ở 2 chỗ; lũy kế 178,100 vs cộng lệnh 173,400"
+  },
+  {
+   "symbol": "PAN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 2,000 cp (0.16%) ở 2 chỗ; lũy kế 1,228,900 vs cộng lệnh 1,226,900"
+  },
+  {
+   "symbol": "PAP",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:24:27 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "PAT",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 100 cp (2.94%) ở 1 chỗ; lũy kế 3,400 vs cộng lệnh 3,300"
+  },
+  {
+   "symbol": "PC1",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,500 cp (0.12%) ở 2 chỗ; lũy kế 1,256,500 vs cộng lệnh 1,255,000"
+  },
+  {
+   "symbol": "PDN",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:21:01 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "PDR",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 15,300 cp (0.15%) ở 1 chỗ; lũy kế 9,884,600 vs cộng lệnh 9,869,300"
+  },
+  {
+   "symbol": "PET",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,000 cp (0.17%) ở 1 chỗ; lũy kế 572,100 vs cộng lệnh 571,100"
+  },
+  {
+   "symbol": "PHP",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,400 cp (0.97%) ở 3 chỗ; lũy kế 144,100 vs cộng lệnh 142,700"
+  },
+  {
+   "symbol": "PLX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 5,600 cp (0.24%) ở 3 chỗ; lũy kế 2,362,600 vs cộng lệnh 2,357,000"
+  },
+  {
+   "symbol": "PNJ",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 60,800 cp (1.21%) ở 3 chỗ; lũy kế 5,030,300 vs cộng lệnh 4,969,500"
+  },
+  {
+   "symbol": "POM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 117,600 cp (3.64%) ở 10 chỗ; lũy kế 3,231,900 vs cộng lệnh 3,114,300"
+  },
+  {
+   "symbol": "POW",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 9,700 cp (0.16%) ở 3 chỗ; lũy kế 5,902,500 vs cộng lệnh 5,892,800"
+  },
+  {
+   "symbol": "PPH",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:37:56 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "PRT",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:45:23 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "PVD",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 17,300 cp (0.92%) ở 3 chỗ; lũy kế 1,881,700 vs cộng lệnh 1,864,400"
+  },
+  {
+   "symbol": "PVP",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,300 cp (0.27%) ở 2 chỗ; lũy kế 481,600 vs cộng lệnh 480,300"
+  },
+  {
+   "symbol": "PVT",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 2,600 cp (0.13%) ở 3 chỗ; lũy kế 1,981,700 vs cộng lệnh 1,979,100"
+  },
+  {
+   "symbol": "PXL",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:44:21 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "QCG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 4,100 cp (3.75%) ở 1 chỗ; lũy kế 109,300 vs cộng lệnh 105,200"
+  },
+  {
+   "symbol": "QNS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 100 cp (0.12%) ở 1 chỗ; lũy kế 81,100 vs cộng lệnh 81,000"
+  },
+  {
+   "symbol": "QTP",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 54,700 cp (29.14%) ở 2 chỗ; lũy kế 187,700 vs cộng lệnh 133,000"
+  },
+  {
+   "symbol": "REE",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,900 cp (0.55%) ở 1 chỗ; lũy kế 345,200 vs cộng lệnh 343,300"
+  },
+  {
+   "symbol": "RTB",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:22:10 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "S4A",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:20:02 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SAB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 14,300 cp (1.12%) ở 2 chỗ; lũy kế 1,275,400 vs cộng lệnh 1,261,100"
+  },
+  {
+   "symbol": "SBB",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:36:33 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SBH",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:31:27 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SBT",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 21,900 cp (2.02%) ở 2 chỗ; lũy kế 1,081,600 vs cộng lệnh 1,059,700"
+  },
+  {
+   "symbol": "SCL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 2,100 cp (9.46%) ở 1 chỗ; lũy kế 22,200 vs cộng lệnh 20,100"
+  },
+  {
+   "symbol": "SCR",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 10,100 cp (1.34%) ở 2 chỗ; lũy kế 752,400 vs cộng lệnh 742,300"
+  },
+  {
+   "symbol": "SCS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 300 cp (0.51%) ở 1 chỗ; lũy kế 58,300 vs cộng lệnh 58,000"
+  },
+  {
+   "symbol": "SEA",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 100 cp (3.45%) ở 1 chỗ; lũy kế 2,900 vs cộng lệnh 2,800"
+  },
+  {
+   "symbol": "SFI",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:21:31 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SGB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 600 cp (1.22%) ở 1 chỗ; lũy kế 49,000 vs cộng lệnh 48,400"
+  },
+  {
+   "symbol": "SGB",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:35:57 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SGI",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 09:07:29 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SGN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 200 cp (3.85%) ở 1 chỗ; lũy kế 5,200 vs cộng lệnh 5,000"
+  },
+  {
+   "symbol": "SGP",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 6,100 cp (27.73%) ở 2 chỗ; lũy kế 22,000 vs cộng lệnh 15,900"
+  },
+  {
+   "symbol": "SGP",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:42:04 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SGT",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,000 cp (33.33%) ở 1 chỗ; lũy kế 3,000 vs cộng lệnh 2,000"
+  },
+  {
+   "symbol": "SGT",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:18:19 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SHB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 128,900 cp (0.52%) ở 4 chỗ; lũy kế 24,990,800 vs cộng lệnh 24,861,900"
+  },
+  {
+   "symbol": "SSB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 600 cp (0.03%) ở 2 chỗ; lũy kế 2,063,700 vs cộng lệnh 2,063,100"
+  },
+  {
+   "symbol": "SSI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 58,800 cp (0.29%) ở 3 chỗ; lũy kế 20,270,100 vs cộng lệnh 20,211,300"
+  },
+  {
+   "symbol": "STB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 18,200 cp (1.17%) ở 3 chỗ; lũy kế 1,554,200 vs cộng lệnh 1,536,000"
+  },
+  {
+   "symbol": "STG",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 09:18:09 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "STK",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 100 cp (0.15%) ở 1 chỗ; lũy kế 66,300 vs cộng lệnh 66,200"
+  },
+  {
+   "symbol": "SWC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 11:02:15 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "SZC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 500 cp (0.11%) ở 2 chỗ; lũy kế 466,100 vs cộng lệnh 465,600"
+  },
+  {
+   "symbol": "TAL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,300 cp (0.20%) ở 1 chỗ; lũy kế 656,600 vs cộng lệnh 655,300"
+  },
+  {
+   "symbol": "TCB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 136,600 cp (0.68%) ở 3 chỗ; lũy kế 20,204,400 vs cộng lệnh 20,067,800"
+  },
+  {
+   "symbol": "TCH",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 34,500 cp (0.57%) ở 3 chỗ; lũy kế 6,057,800 vs cộng lệnh 6,023,300"
+  },
+  {
+   "symbol": "TCI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,600 cp (45.71%) ở 0 chỗ; lũy kế 3,500 vs cộng lệnh 1,900"
+  },
+  {
+   "symbol": "TCL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 200 cp (1.45%) ở 1 chỗ; lũy kế 13,800 vs cộng lệnh 13,600"
+  },
+  {
+   "symbol": "TCM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,000 cp (0.07%) ở 1 chỗ; lũy kế 1,398,300 vs cộng lệnh 1,397,300"
+  },
+  {
+   "symbol": "TCX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 11,200 cp (0.20%) ở 4 chỗ; lũy kế 5,593,500 vs cộng lệnh 5,582,300"
+  },
+  {
+   "symbol": "TED",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 10:10:18 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TID",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:33:31 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TIN",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:23:54 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TIP",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:24:21 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TMS",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:46:38 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TN1",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:50:14 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TNH",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,000 cp (1.61%) ở 1 chỗ; lũy kế 62,300 vs cộng lệnh 61,300"
+  },
+  {
+   "symbol": "TOS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 500 cp (4.95%) ở 1 chỗ; lũy kế 10,100 vs cộng lệnh 9,600"
+  },
+  {
+   "symbol": "TPB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 17,900 cp (0.20%) ở 2 chỗ; lũy kế 8,867,100 vs cộng lệnh 8,849,200"
+  },
+  {
+   "symbol": "TRV",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 200 cp (3.85%) ở 1 chỗ; lũy kế 5,200 vs cộng lệnh 5,000"
+  },
+  {
+   "symbol": "TRV",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:41:10 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TVB",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:17:01 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "TVN",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,000 cp (0.40%) ở 1 chỗ; lũy kế 247,600 vs cộng lệnh 246,600"
+  },
+  {
+   "symbol": "TVS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 11,500 cp (6.96%) ở 1 chỗ; lũy kế 165,200 vs cộng lệnh 153,700"
+  },
+  {
+   "symbol": "VCB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 89,400 cp (1.67%) ở 4 chỗ; lũy kế 5,359,400 vs cộng lệnh 5,270,000"
+  },
+  {
+   "symbol": "VCG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 69,400 cp (1.54%) ở 2 chỗ; lũy kế 4,502,700 vs cộng lệnh 4,433,300"
+  },
+  {
+   "symbol": "VCI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 21,500 cp (0.23%) ở 3 chỗ; lũy kế 9,414,600 vs cộng lệnh 9,393,100"
+  },
+  {
+   "symbol": "VCK",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 200 cp (0.01%) ở 1 chỗ; lũy kế 2,290,500 vs cộng lệnh 2,290,300"
+  },
+  {
+   "symbol": "VCP",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 3,100 cp (1.86%) ở 5 chỗ; lũy kế 166,500 vs cộng lệnh 163,400"
+  },
+  {
+   "symbol": "VEA",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 11,700 cp (4.32%) ở 7 chỗ; lũy kế 270,700 vs cộng lệnh 259,000"
+  },
+  {
+   "symbol": "VFC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:43:17 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VGG",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:17:21 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VGI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 13,300 cp (6.25%) ở 5 chỗ; lũy kế 212,700 vs cộng lệnh 199,400"
+  },
+  {
+   "symbol": "VGR",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:03:03 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VGV",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:03:36 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VHC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 1,600 cp (1.08%) ở 2 chỗ; lũy kế 148,800 vs cộng lệnh 147,200"
+  },
+  {
+   "symbol": "VHM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 71,900 cp (1.41%) ở 3 chỗ; lũy kế 5,094,900 vs cộng lệnh 5,023,000"
+  },
+  {
+   "symbol": "VIB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 6,300 cp (0.12%) ở 3 chỗ; lũy kế 5,461,900 vs cộng lệnh 5,455,600"
+  },
+  {
+   "symbol": "VIC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 11,900 cp (1.08%) ở 4 chỗ; lũy kế 1,100,800 vs cộng lệnh 1,088,900"
+  },
+  {
+   "symbol": "VIP",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:29:52 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VIW",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 2,700 cp (3.97%) ở 3 chỗ; lũy kế 68,000 vs cộng lệnh 65,300"
+  },
+  {
+   "symbol": "VIX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 654,700 cp (1.89%) ở 5 chỗ; lũy kế 34,674,400 vs cộng lệnh 34,019,700"
+  },
+  {
+   "symbol": "VJC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 3,900 cp (0.41%) ở 4 chỗ; lũy kế 962,300 vs cộng lệnh 958,400"
+  },
+  {
+   "symbol": "VLB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 200 cp (1.80%) ở 1 chỗ; lũy kế 11,100 vs cộng lệnh 10,900"
+  },
+  {
+   "symbol": "VLC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 15,600 cp (3.94%) ở 1 chỗ; lũy kế 396,100 vs cộng lệnh 380,500"
+  },
+  {
+   "symbol": "VLC",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:25:31 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VLW",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 500 cp (27.78%) ở 1 chỗ; lũy kế 1,800 vs cộng lệnh 1,300"
+  },
+  {
+   "symbol": "VLW",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:21:45 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VNB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 500 cp (4.50%) ở 1 chỗ; lũy kế 11,100 vs cộng lệnh 10,600"
+  },
+  {
+   "symbol": "VND",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 12,400 cp (0.11%) ở 4 chỗ; lũy kế 11,693,500 vs cộng lệnh 11,681,100"
+  },
+  {
+   "symbol": "VNM",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 1,400 cp (0.09%) ở 3 chỗ; lũy kế 1,601,200 vs cộng lệnh 1,599,800"
+  },
+  {
+   "symbol": "VNZ",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:34:29 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VOS",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 3,100 cp (0.98%) ở 2 chỗ; lũy kế 315,800 vs cộng lệnh 312,700"
+  },
+  {
+   "symbol": "VPB",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 58,900 cp (0.40%) ở 3 chỗ; lũy kế 14,635,500 vs cộng lệnh 14,576,600"
+  },
+  {
+   "symbol": "VPD",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 14:20:30 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VPI",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 4,700 cp (0.33%) ở 2 chỗ; lũy kế 1,417,000 vs cộng lệnh 1,412,300"
+  },
+  {
+   "symbol": "VPL",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 3,200 cp (0.62%) ở 2 chỗ; lũy kế 517,100 vs cộng lệnh 513,900"
+  },
+  {
+   "symbol": "VPX",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 11,600 cp (1.58%) ở 2 chỗ; lũy kế 733,100 vs cộng lệnh 721,500"
+  },
+  {
+   "symbol": "VRE",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 32,300 cp (1.25%) ở 3 chỗ; lũy kế 2,592,600 vs cộng lệnh 2,560,300"
+  },
+  {
+   "symbol": "VSC",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 9,200 cp (0.19%) ở 3 chỗ; lũy kế 4,792,100 vs cộng lệnh 4,782,900"
+  },
+  {
+   "symbol": "VSF",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 6,800 cp (20.80%) ở 1 chỗ; lũy kế 32,700 vs cộng lệnh 25,900"
+  },
+  {
+   "symbol": "VSF",
+   "date": "2026-12-25",
+   "check": "incomplete_day",
+   "level": "warn",
+   "detail": "lệnh cuối lúc 13:28:31 < 14:45:00 → có thể lấy giữa phiên"
+  },
+  {
+   "symbol": "VTO",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "warn",
+   "detail": "nguồn thiếu 500 cp (0.36%) ở 1 chỗ; lũy kế 140,300 vs cộng lệnh 139,800"
+  },
+  {
+   "symbol": "VTP",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 7,000 cp (0.96%) ở 4 chỗ; lũy kế 730,500 vs cộng lệnh 723,500"
+  },
+  {
+   "symbol": "YEG",
+   "date": "2026-12-25",
+   "check": "acc_vol",
+   "level": "error",
+   "detail": "nguồn thiếu 12,200 cp (2.14%) ở 2 chỗ; lũy kế 570,300 vs cộng lệnh 558,100"
+  }
+ ]
+}
